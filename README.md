@@ -9,8 +9,11 @@ Ce portfolio , permet de retrouver mes exercices, mes projets académiques et me
 
 # Mon parcours
 2025-Obtention du Bac STSS
+
 septembre 2025 - 1er année du BTS Analyse Médicale
+
 2026 - après l'arrêt du BTS , 3 mois en usine agroalimentaire
+
 novembre 2026 - 1er année BTS SIO option SISR avec le CNED 
 
 
